@@ -7,7 +7,8 @@ unsigned char	reverse_bits(unsigned char byte)
 	i = 0;
 	while (i < 8)
 	{
-		rev = (rev << 1) | (byte & 1);
+		rev <<= 1;
+		rev |= (byte & 1);
 		byte >>= 1;
 		i++;
 	}
