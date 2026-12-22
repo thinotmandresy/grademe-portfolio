@@ -1,5 +1,7 @@
 #include <unistd.h>
 
+// greet prints three fixed lines and ignores its command line.
+// The lines are already correct: make the file build.
 int	main(int argc, char **argv)
 {
 	int	fd = 1;
