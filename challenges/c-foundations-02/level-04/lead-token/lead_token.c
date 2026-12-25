@@ -1,25 +1,30 @@
 #include <unistd.h>
 
-int	gm_isspace(int c)
+int	gm_isspace(unsigned char c)
 {
-	return (c == ' ' || c == '\t' || c == '\n'
-		|| c == '\f' || c == '\v' || c == '\r');
+	return (c == ' ' || (c >= '\t' && c <= '\r'));
 }
 
-void	print(const char *s)
+void	print_lead_token(const char *s)
 {
-	while (gm_isspace(*s))
-		s++;
-	while (*s && !gm_isspace(*s))
-		write(1, s++, 1);
+	int	i;
+
+	i = 0;
+	while (gm_isspace(s[i]))
+		i++;
+	while (s[i] && !gm_isspace(s[i]))
+	{
+		write(1, &s[i], 1);
+		i++;
+	}
 }
 
 int	main(int argc, char *argv[])
 {
-	if (argc != 2)
-		write(1, "wrong number of arguments", 25);
+	if (argc == 2)
+		print_lead_token(argv[1]);
 	else
-		print(argv[1]);
+		write(1, "wrong number of arguments", 25);
 	write(1, "\n", 1);
 	return (0);
 }

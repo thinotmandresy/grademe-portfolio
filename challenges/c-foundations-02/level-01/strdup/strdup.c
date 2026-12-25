@@ -2,9 +2,10 @@
 
 char	*gm_strdup(const char *src)
 {
+	int		i;
 	char	*dup;
-	int		i = 0;
 
+	i = 0;
 	while (src[i])
 		i++;
 	dup = malloc(i + 1);
