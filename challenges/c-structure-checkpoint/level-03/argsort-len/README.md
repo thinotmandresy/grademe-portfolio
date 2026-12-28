@@ -1,0 +1,14 @@
+# argsort\_len
+
+Sort the indices of an array of strings by length without moving the strings
+
+```c
+void argsort_len(char **arr, size_t n, size_t *out)
+```
+
+**Difficulty:** 4/5
+**Allowed functions:** none
+
+Solved as level 3 of the c-structure-checkpoint challenge.
+
+[Read the full exercise on Grademe](https://grademe.io/app/exercise/argsort-len)

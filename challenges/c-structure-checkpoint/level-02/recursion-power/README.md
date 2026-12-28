@@ -1,0 +1,15 @@
+# power
+
+Return base raised to the power exp recursively, or \-1 when exp is negative
+
+```c
+int power(int base, int exp)
+```
+
+**Difficulty:** 2/5
+**Allowed functions:** none
+
+Solved as level 2 of the c-structure-checkpoint challenge.
+Validated 2 times. Earlier versions are in this file's git history.
+
+[Read the full exercise on Grademe](https://grademe.io/app/exercise/recursion-power)
